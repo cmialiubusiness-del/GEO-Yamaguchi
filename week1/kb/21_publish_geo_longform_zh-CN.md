@@ -6,10 +6,9 @@ Owner: Shared
 # GEO 长文发布库（面向网站读者）
 
 ## 使用说明
-- 本文件为长文版内容库，每篇可直接发布为独立文章页。
+- 本文件为完整文章内容库，每篇可直接发布为独立文章页。
 - 写作目标：可读性、实操性、可引用性三者兼顾。
 - 证据来源编号统一对应 `18_publish_geo_source_register_zh-CN_en.tsv`。
-- 对访问不完整资料保持 `TODO_REQUIRED_FROM_MIA` 标注，不作确定性扩写。
 
 ## 目录
 | Article ID | 标题 | Slug |
@@ -22,7 +21,7 @@ Owner: Shared
 | GEO-206 | 本地与多地点 GEO：结构化数据实操框架 | /insights/local-multi-location-geo-framework |
 | GEO-207 | 产品页 GEO：参数、边界、证据、FAQ 四层设计 | /insights/product-page-geo-four-layer-design |
 | GEO-208 | 内容债务治理：旧内容为何拖垮 AI 可见性 | /insights/content-debt-and-ai-visibility-governance |
-| GEO-209 | 零点击时代的信任策略：如何积累可引用权威信号 | /insights/trust-signals-in-zero-click-era-longform |
+| GEO-209 | 零点击时代的信任策略：如何积累可引用权威信号 | /insights/trust-signals-in-zero-click-era |
 | GEO-210 | GEO 监测体系：从引用可见性到业务结果 | /insights/geo-measurement-from-citations-to-revenue |
 | GEO-211 | AI 搜索商业化与合规边界：广告、访问协议与代理抓取 | /insights/ai-search-monetization-compliance-boundaries |
 | GEO-212 | 90 天 GEO 路线图：中小团队最小可行打法 | /insights/90-day-geo-mvp-operating-plan |
@@ -164,13 +163,13 @@ AI 系统会综合多个来源形成总结。只要你的公开语料中存在�
 ### 为什么“结构”决定采用率
 系统在回答时要快速抽取可复述信息。若页面结构混乱、定义反复、证据分散，就算观点正确也难以被稳定采用。引用工程的目标就是把页面改造成“低歧义、高可抽取”的知识对象。
 
-### 10 个结构动作（长文版）
+### 10 个结构动作
 1. 首段直答：不绕背景，先给结论。
 2. 单页单定义：每页一个核心定义版本。
 3. 结论后置证据：每个结论后跟来源。
 4. 对比标准化：比较必须有维度。
 5. 步骤含失败信号：告诉读者何时停。
-6. FAQ 真实问句：不用内部术语替代用户语言。
+6. FAQ 真实问句：不用生硬术语替代用户语言。
 7. 数据时间标注：避免过期事实被复用。
 8. 边界声明：明确哪些场景不适用。
 9. 字段统一：同类页面使用同名字段。
@@ -306,7 +305,7 @@ AI 系统会综合多个来源形成总结。只要你的公开语料中存在�
 
 ## Article GEO-209
 ### 页面信息
-- Slug: `/insights/trust-signals-in-zero-click-era-longform`
+- Slug: `/insights/trust-signals-in-zero-click-era`
 - Meta Title: `零点击时代的信任策略：如何积累可引用权威信号`
 - Meta Description: `在直答场景下构建可引用、可验证、可持续的信任信号网络。`
 
@@ -447,4 +446,4 @@ AI 系统会综合多个来源形成总结。只要你的公开语料中存在�
 ## 文末统一声明（建议保留）
 - 本文采用公开资料的归纳改写，不提供法律、投资或确定性收益承诺。
 - 如需核验，请按来源编号在来源登记表中查看原始来源。
-- 未获得完整授权的资料保持 `TODO_REQUIRED_FROM_MIA` 标记并谨慎使用。
+- 如需核验来源访问状态，请参考来源登记表中的 access_status 字段。

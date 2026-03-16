@@ -6,10 +6,9 @@ Owner: Shared
 # GEO Longform Publishing Library
 
 ## Usage Notes
-- This is the longform edition for direct website publication.
+- This is a complete, publication-ready article library.
 - Each article is written for reader value and AI citability.
 - Evidence IDs map to `18_publish_geo_source_register_zh-CN_en.tsv`.
-- Incomplete-access sources remain marked as `TODO_REQUIRED_FROM_MIA`.
 
 ## Index
 | Article ID | Title | Slug |
@@ -22,7 +21,7 @@ Owner: Shared
 | GEO-206 | Local and Multi-Location GEO: A Structured Data Framework | /en/insights/local-multi-location-geo-framework |
 | GEO-207 | GEO for Product Pages: A 4-Layer Design (Specs, Boundaries, Evidence, FAQ) | /en/insights/product-page-geo-four-layer-design |
 | GEO-208 | Content Debt Governance: Why Legacy Content Hurts AI Visibility | /en/insights/content-debt-and-ai-visibility-governance |
-| GEO-209 | Trust Strategy in the Zero-Click Era: Building Citable Authority Signals | /en/insights/trust-signals-in-zero-click-era-longform |
+| GEO-209 | Trust Strategy in the Zero-Click Era: Building Citable Authority Signals | /en/insights/trust-signals-in-zero-click-era |
 | GEO-210 | GEO Measurement: From Citation Visibility to Business Outcomes | /en/insights/geo-measurement-from-citations-to-revenue |
 | GEO-211 | AI Search Monetization and Compliance Boundaries | /en/insights/ai-search-monetization-compliance-boundaries |
 | GEO-212 | A 90-Day GEO Plan: Minimum Viable Operations for Lean Teams | /en/insights/90-day-geo-mvp-operating-plan |
@@ -229,9 +228,9 @@ Use a “local fact card” for each location page: service area, operating hour
 
 ## Article GEO-209
 ### Page Metadata
-- Slug: `/en/insights/trust-signals-in-zero-click-era-longform`
+- Slug: `/en/insights/trust-signals-in-zero-click-era`
 - Meta Title: `Trust Strategy in the Zero-Click Era: Building Citable Authority Signals`
-- Meta Description: `A longform framework for creating trust signals that improve AI citation probability.`
+- Meta Description: `A practical framework for creating trust signals that improve AI citation probability.`
 
 ### TL;DR
 - Zero-click does not eliminate content value; it shifts value toward trust and citation.[S25][S52]

@@ -1,51 +1,177 @@
 Audience: Internal
 Language: zh-CN
-Last Updated: 2026-03-13
+Last Updated: 2026-03-16
 Owner: Shared
 
-# W1-03 差距地图与 4 周攻坚计划（GEO 业务线优先）
+# W1-03 差距地图与 4 周攻坚计划（审阅友好版）
 
-## 一、目标重述（本轮细化）
-- 目标1：在官网新增并做强 GEO 业务线，不只是“有页面”，而是可被检索、可被引用、可转化。
-- 目标2：把 GEO 业务线反向带动公司整体业务（小红书/中国渠道服务）的 SEO 与 GEO 可见性。
+## 一、目标
+- 目标A：4周内上线可承接 GEO/AEO/AI 搜索优化需求的服务体系页面。
+- 目标B：让 GEO 业务线与中国增长业务形成协同，而不是孤立页面。
+- 目标C：交付可直接转 Jira 的任务包，带 Owner、周期、DoD、证据。
 
-## 二、差距地图（Yamaguchi vs 精准竞品）
+## 二、差距地图
 
-| 差距项 | Yamaguchi 现状 | 对标证据 | 影响 | 优先级 |
-|---|---|---|---|---|
-| GEO 服务入口缺失 | `yamaguchitech.cn/en` 未见 GEO/AEO/AI SEO 服务定位 | [Yamaguchi EN](https://yamaguchitech.cn/en) vs [AIPOGEO](https://www.aipogeo.com/en/) vs [NoGood AEO](https://nogood.io/answer-engine-optimization-service/) | GEO 商业词无法承接，新增业务线难被检索 | P0 |
-| 基础抓取阻塞 | `robots.txt` 404、`sitemap.xml` 404 | [robots](https://yamaguchitech.cn/robots.txt) · [sitemap](https://yamaguchitech.cn/sitemap.xml) | 影响新页面索引速度和稳定性 | P0 |
-| 可引用结构不足 | 当前页面 schema 信号缺失，FAQ结构缺失 | [Yamaguchi EN](https://yamaguchitech.cn/en) vs [FirstPage](https://www.firstpage.hk/seo-for-ai/) vs [NoGood](https://nogood.io/answer-engine-optimization-service/) | 在 AI/答案摘要场景中不易被引用 | P0 |
-| 业务模式呈现弱 | 缺“评估报告-方案-案例”产品化叙事 | [AIPOGEO](https://www.aipogeo.com/en/)（Assessment Report/Service plan） · [Charlesworth](https://www.charlesworth-group.com/aeo-geo-optimisation-services)（Audit） | GEO 线索转化链不完整 | P1 |
-| GEO 与原有业务割裂风险 | GEO 未与小红书/中国渠道服务做联动入口 | [Charlesworth sitemap](https://www.charlesworth-group.com/sitemap.xml)（GEO与Baidu/Wechat/XHS并列） | 不能放大整体业务协同 | P1 |
-| 品牌词歧义 | `YamaguchiTech GEO` 结果高度混淆 | [SERP](https://search.brave.com/search?q=YamaguchiTech%20GEO&source=web) | 品牌召回弱，难进入高意图漏斗 | P1 |
-| CN GEO 词数据噪声 | CN 服务词结果媒体/社区占比高，服务商识别不稳定 | [CN样本1](https://search.brave.com/search?q=%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%20%E6%9C%8D%E5%8A%A1%20%E5%95%86&source=web&country=cn&lang=zh-hans) · [CN样本2](https://m.sogou.com/web/searchList.jsp?keyword=%E4%BB%80%E4%B9%88%E6%98%AF%20%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%20GEO) | 关键词优先级判断易偏差 | P2（待确认） |
+### 差距 1：GEO 服务承接缺失（P0）
+- 现状：Yamaguchi 未见独立 GEO/AEO 服务承接页。
+- 影响：高意图服务词无法承接。
+- 对标证据：
+  - https://nogood.io/answer-engine-optimization-service/
+  - https://www.omnius.so/geo-agency
+  - https://www.aipogeo.com/en/
 
-## 三、4 周低成本快补（可直接转 Jira）
+### 差距 2：抓取与索引基础薄弱（P0）
+- 现状：robots 与 sitemap 返回 404（样本）。
+- 影响：新页面索引反馈不稳定。
+- 对标证据：
+  - https://yamaguchitech.cn/robots.txt
+  - https://yamaguchitech.cn/sitemap.xml
 
-| Jira ID | 攻坚点 | Owner | 周期 | 交付物 | DoD（验收标准） | 证据依据 |
-|---|---|---|---|---|---|---|
-| GEO-W1-101 | GEO 信息架构上线（Hub+4 子页） | Ema | Week 1 | `/geo/`、`/geo/chatgpt/`、`/geo/perplexity/`、`/geo/gemini/`、`/geo/llm-citation/` | 5 页可抓取、可索引；主导航+页脚可达 | [FirstPage SEO for AI](https://www.firstpage.hk/seo-for-ai/) |
-| GEO-W1-102 | 技术阻塞修复（robots/sitemap/canonical/hreflang） | Ema | Week 1 | `robots.txt`、`sitemap.xml`、三语 canonical/hreflang | HTTP 200；三语互指正确；Search Console 可提交 | [Yamaguchi robots](https://yamaguchitech.cn/robots.txt) · [Yamaguchi sitemap](https://yamaguchitech.cn/sitemap.xml) |
-| GEO-W1-103 | GEO 服务产品化文案（评估报告+方案+里程碑） | Mia | Week 1-2 | GEO 主服务页“审计-执行-复盘”模板 | 页面出现明确报价/方案锚点和 CTA；可销售讲解 | [AIPOGEO](https://www.aipogeo.com/en/) · [Charlesworth GEO](https://www.charlesworth-group.com/aeo-geo-optimisation-services) |
-| GEO-W1-104 | FAQ Hub（中英 20 问） | Mia | Week 1-2 | `/faq/geo/` + 20 个 Q&A 节点 | 每问包含“短答+步骤+证据链接+CTA”；入 sitemap | [NoGood AEO](https://nogood.io/answer-engine-optimization-service/) · [FirstPage](https://www.firstpage.hk/seo-for-ai/) |
-| GEO-W1-105 | Schema 批量落地（Service/FAQPage/Breadcrumb/Organization） | Ema | Week 2 | JSON-LD 模板与批量注入 | 新 GEO 页与 FAQ 页结构化校验通过 | [NoGood AEO](https://nogood.io/answer-engine-optimization-service/) |
-| GEO-W1-106 | GEO×原业务联动页（小红书/Baidu/Wechat） | Mia | Week 2-3 | 3 个联动页：`/geo/xiaohongshu`、`/geo/baidu`、`/geo/wechat` | 每页有业务场景、案例链接、跨页内链 | [Charlesworth sitemap](https://www.charlesworth-group.com/sitemap.xml) |
-| GEO-W1-107 | 案例快补（6篇“问题-动作-结果”） | Mia | Week 2-3 | 6 篇 GEO/SEO 联动案例页 | 每篇至少 3 个量化指标，含可引用数据点 | [AIPOGEO](https://www.aipogeo.com/en/) |
-| GEO-W1-108 | 资源中心 MVP（8 篇问题词文章） | Mia | Week 3-4 | `/resources/geo/` + 8 篇文章 | 覆盖“什么是GEO/如何被AI引用/如何做AEO”等核心问题词 | [NoGood Blog入口](https://nogood.io/answer-engine-optimization-service/) |
-| GEO-W1-109 | 第三方分发快补（目录+社媒） | Mia | Week 3-4 | 完成 3 个目录页 + LinkedIn 连续 4 周更新 | 目录页可访问且反链回 GEO Hub；形成首批外部触点 | [Clutch](https://clutch.co/seo-firms/generative-engine-optimization) |
-| GEO-W1-110 | SERP 监控周报（CN+Global） | Ema | Week 1-4 | 每周一份域名份额 TSV + 变化摘要 | 固定关键词集、固定地理参数、可回溯趋势 | [Global样本](https://search.brave.com/search?q=GEO%20optimization%20services%20hong%20kong&source=web) · [CN样本](https://m.sogou.com/web/searchList.jsp?keyword=%E4%BB%80%E4%B9%88%E6%98%AF%20%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%20GEO) |
+### 差距 3：可引用结构不足（P0）
+- 现状：FAQ 与 schema 信号偏弱。
+- 影响：AI 摘要与答案场景引用概率低。
+- 对标证据：
+  - https://victorious.com/services/answer-engine-optimization/
+  - https://nogood.io/answer-engine-optimization-service/
 
-## 四、8-12 周中期提升项
+### 差距 4：GEO 与中国渠道协同弱（P1）
+- 现状：GEO 与 XHS/Baidu/Wechat 服务线未形成清晰联动。
+- 影响：无法放大整体业务协同价值。
+- 对标证据：
+  - https://www.charlesworth-group.com/aeo-geo-optimisation-services
+  - https://marketingtochina.com/xiaohongshu-agency-china/
 
-| Jira ID | 提升项 | Owner | 周期 | 目标 | 核心指标 |
-|---|---|---|---|---|---|
-| GEO-M1-201 | 程序化场景页（行业×引擎×渠道） | Ema | 8-12 周 | 建立 GEO 长尾覆盖矩阵 | 新增 30+ 可索引场景页 |
-| GEO-M1-202 | 数据资产与引用库（白皮书/基准） | Mia | 8-12 周 | 提升 AI 引用概率与外链吸附力 | 2 份报告 + 20 条可引用数据卡 |
-| GEO-M1-203 | 实体与知识图谱增强 | Ema | 8-12 周 | 打通品牌-服务-案例实体关系 | 核心页 schema 覆盖率 > 90% |
-| GEO-M1-204 | 官网-第三方-回流闭环 | Mia | 8-12 周 | 扩展分发面并建立回流 | 每月新增 6+ 外部有效触点 |
-| GEO-M1-205 | GEO 转化链 AB 测试 | Ema | 8-12 周 | 提升咨询转化 | GEO 线索转化率提升 20%（目标） |
+### 差距 5：品牌词防混淆不足（P1）
+- 现状：`YamaguchiTech GEO` 有明显非同类结果。
+- 影响：品牌检索转化效率下降。
+- 证据：
+  - https://search.brave.com/search?q=YamaguchiTech%20GEO&source=web
 
-## 五、本轮执行注意事项（待确认）
-- CN 环境中“GEO/AEO”缩写存在语义混淆，建议在 Week 2 增加人工复核样本，避免仅依赖自动抓取结论（待确认）。
-- 竞品的全站多语言策略在样本页层面不完全可见，当前结论基于公开页面与 sitemap 信号（待确认）。
+### 差距 6：海外候选池覆盖不系统（P1）
+- 现状：过去海外样本深度不足。
+- 影响：策略更新滞后风险高。
+- 证据：
+  - https://concurate.com/best-generative-engine-optimization-companies-ai-visibility/
+
+## 三、4 周快补任务（Jira 直转）
+
+### GEO-W1-101
+- Owner：Ema
+- 周期：Week 1
+- 任务：上线 `/geo/` 与引擎子页（chatgpt/perplexity/gemini）。
+- DoD：4个页面可索引、可内链、可转化。
+- 证据：
+  - https://www.omnius.so/geo-agency
+  - https://www.webfx.com/seo/services/ai-search-optimization/
+
+### GEO-W1-102
+- Owner：Ema
+- 周期：Week 1
+- 任务：修复 `robots.txt`、`sitemap.xml`、canonical。
+- DoD：robots/sitemap 返回 200，站长平台可提交。
+- 证据：
+  - https://yamaguchitech.cn/robots.txt
+  - https://yamaguchitech.cn/sitemap.xml
+
+### GEO-W1-103
+- Owner：Mia
+- 周期：Week 1-2
+- 任务：建立 GEO 服务页模板（服务/FAQ/案例/资源）。
+- DoD：每个服务页含四大结构块。
+- 证据：
+  - https://nogood.io/answer-engine-optimization-service/
+  - https://www.firstpage.hk/seo-for-ai/
+
+### GEO-W1-104
+- Owner：Ema
+- 周期：Week 2
+- 任务：20条 FAQ（中英）+ FAQPage JSON-LD。
+- DoD：抽检10条可直接回答，结构化校验通过。
+- 证据：
+  - https://victorious.com/services/answer-engine-optimization/
+
+### GEO-W1-105
+- Owner：Mia
+- 周期：Week 2
+- 任务：补 6 张 GEO×中国渠道案例证据卡。
+- DoD：每张含行业、问题、动作、结果与量化指标。
+- 证据：
+  - https://www.charlesworth-group.com/aeo-geo-optimisation-services
+  - https://marketingtochina.com/xiaohongshu-agency-china/
+
+### GEO-W1-106
+- Owner：Mia
+- 周期：Week 2-3
+- 任务：补位引擎词内容（ChatGPT/Gemini/Perplexity）。
+- DoD：3篇文章与服务页完成内链闭环。
+- 证据：
+  - https://www.omnius.so/geo-agency
+
+### GEO-W1-107
+- Owner：Ema
+- 周期：Week 3
+- 任务：上线品牌防混淆页（About YamaguchiTech GEO）。
+- DoD：品牌词可召回官方说明页（待确认）。
+- 证据：
+  - https://search.brave.com/search?q=YamaguchiTech%20GEO&source=web
+
+### GEO-W1-108
+- Owner：Mia
+- 周期：Week 3-4
+- 任务：做第三方分发起步（LinkedIn + 行业目录 + PR）。
+- DoD：4条分发内容 + 2个目录页，回链 GEO Hub。
+- 证据：
+  - https://clutch.co/seo-firms/generative-engine-optimization
+
+### GEO-W1-109
+- Owner：Ema
+- 周期：Week 1-4
+- 任务：建立 CN+Global SERP 监控周报。
+- DoD：每周输出域名份额变化与风险预警。
+- 证据：
+  - https://search.brave.com/search?q=GEO%20optimization%20services%20hong%20kong&source=web
+  - https://search.brave.com/search?q=生成式引擎优化+服务+商&source=web&country=cn&lang=zh-hans
+
+### GEO-W1-110
+- Owner：Mia
+- 周期：Week 4
+- 任务：建立 Concurate 候选池滚动复筛机制。
+- DoD：17家候选至少复核10家。
+- 证据：
+  - https://concurate.com/best-generative-engine-optimization-companies-ai-visibility/
+
+## 四、8-12 周中期项
+
+### GEO-M1-201
+- Owner：Ema
+- 任务：行业场景页矩阵（行业×引擎×渠道）。
+- KPI：新增 30+ 可索引场景页。
+- 证据：https://www.webfx.com/seo/services/ai-search-optimization/
+
+### GEO-M1-202
+- Owner：Mia
+- 任务：GEO 数据资产（报告 + 数据卡）。
+- KPI：2 份报告 + 20 条数据卡。
+- 证据：https://firstpagesage.com/generative-engine-optimization/
+
+### GEO-M1-203
+- Owner：Ema
+- 任务：Service/FAQ/Article 结构化体系升级。
+- KPI：核心模板页 schema 校验通过率 > 90%。
+- 证据：https://victorious.com/services/answer-engine-optimization/
+
+### GEO-M1-204
+- Owner：Mia
+- 任务：官网-第三方-线索回流闭环。
+- KPI：每月新增 6+ 有效外部触点。
+- 证据：https://nogood.io/answer-engine-optimization-service/
+
+### GEO-M1-205
+- Owner：Ema
+- 任务：GEO 转化链 AB 测试。
+- KPI：GEO 线索转化率目标 +20%。
+- 证据：https://www.aipogeo.com/en/
+
+## 五、待确认
+- `firstpage.hk` 端点在本环境有间歇抓取波动，技术结论需人工复核。
+- CN 术语词 SERP 媒体占比高，建议继续人工抽样校验。
