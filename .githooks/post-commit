@@ -1,16 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
-if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
-  exit 0
+# Optional direct push to current repo origin (best effort only)
+if git remote get-url origin >/dev/null 2>&1; then
+  branch="$(git rev-parse --abbrev-ref HEAD || true)"
+  if [ -n "${branch:-}" ] && [ "$branch" != "HEAD" ]; then
+    git push -u origin "$branch" >/dev/null 2>&1 || true
+  fi
 fi
-if ! git remote get-url origin >/dev/null 2>&1; then
-  echo "[auto-push] origin not set; skip push."
-  exit 0
-fi
-branch="$(git rev-parse --abbrev-ref HEAD)"
-if [ -z "$branch" ] || [ "$branch" = "HEAD" ]; then
-  echo "[auto-push] detached HEAD; skip push."
-  exit 0
-fi
-echo "[auto-push] pushing origin/$branch ..."
-git push -u origin "$branch"
+# Always sync this project into GitHub repo folder GEO-Yamaguchi
+"$(git rev-parse --show-toplevel)/.githooks/sync_to_geo_gtm_mvp.sh" || true
