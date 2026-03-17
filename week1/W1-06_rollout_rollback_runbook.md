@@ -1,7 +1,7 @@
 Audience: Internal
 Language: zh-CN
 Last Updated: 2026-03-12
-Owner: Shared
+Owner: Mia
 
 # W1-06 上线与回滚 Runbook（含 W1-03 对标增补）
 
@@ -15,20 +15,20 @@ Owner: Shared
 | 角色 | 职责 | 决策权 |
 |---|---|---|
 | Mia | 业务放行、内容验收、业务恢复确认 | 业务决策 |
-| Ema | 技术放行、发布执行授权、回滚决策 | 技术决策 |
+| Mia | 技术放行、发布执行授权、回滚决策 | 技术决策 |
 | Engineer | 执行发布、执行回滚、记录证据 | 执行 |
 
 ## 3) 发布前门禁（Go/No-Go）
 
 ### T-24h
-- Owner: Ema
+- Owner: Mia
 - 必须通过：
   - W1-06 工单状态达到“可发布”。
   - QA 命令检查项全绿。
   - 最近稳定版本 `release_baseline` 已确认。
 
 ### T-2h
-- Owner: Mia + Ema
+- Owner: Mia
 - 必须通过：
   - FAQ 详情页数量达标（>=12）。
   - 资源详情页数量达标（>=8）。
@@ -36,7 +36,7 @@ Owner: Shared
   - 首页与页脚已出现服务/案例/资源/FAQ 入口。
 
 ### T-30m
-- Owner: Ema
+- Owner: Mia
 - 必须通过：
   - 告警通道可达并完成一次演练。
   - 回滚命令已预演。
@@ -73,13 +73,13 @@ Owner: Shared
 
 | 指标 | 阈值 | 连续时长 | Owner | 动作 |
 |---|---|---|---|---|
-| HTTP 5xx 错误率 | >2% | 5分钟 | Ema | 暂停推进并排查 |
-| 页面 P95 | >2.5s | 10分钟 | Ema | 降级或回滚 |
-| 可用率 | <99.0% | 5分钟 | Ema | 触发P1流程 |
-| 表单成功率 | 较近7日均值下降 >30% | 15分钟 | Ema + Mia | 排查接口与埋点 |
-| FAQ交互事件 | `faq_expand` 突降为0 | 10分钟 | Ema | 排查FAQ路由与JS错误 |
-| 资源点击事件 | `resource_card_click` 突降为0 | 10分钟 | Ema | 排查资源入口与埋点 |
-| Search Console 异常 | canonical/hreflang 冲突激增 | 当日 | Ema | 执行SEO热修复 |
+| HTTP 5xx 错误率 | >2% | 5分钟 | Mia | 暂停推进并排查 |
+| 页面 P95 | >2.5s | 10分钟 | Mia | 降级或回滚 |
+| 可用率 | <99.0% | 5分钟 | Mia | 触发P1流程 |
+| 表单成功率 | 较近7日均值下降 >30% | 15分钟 | Mia | 排查接口与埋点 |
+| FAQ交互事件 | `faq_expand` 突降为0 | 10分钟 | Mia | 排查FAQ路由与JS错误 |
+| 资源点击事件 | `resource_card_click` 突降为0 | 10分钟 | Mia | 排查资源入口与埋点 |
+| Search Console 异常 | canonical/hreflang 冲突激增 | 当日 | Mia | 执行SEO热修复 |
 
 ## 6) 回滚触发条件
 - 满足任一条件即触发回滚：
@@ -90,7 +90,7 @@ Owner: Shared
   - 关键重定向错误导致历史入口大量 404。
 
 ## 7) 回滚步骤（标准 7 步）
-1. Ema 宣布进入回滚并冻结新变更。
+1. Mia 宣布进入回滚并冻结新变更。
 2. Engineer 回滚到 `release_baseline`。
 3. 清理受影响路径的 CDN 缓存。
 4. 验证基础可用性：根路径、三语入口、robots、sitemap。
@@ -130,6 +130,6 @@ Owner: Shared
   - 演练记录可追溯。
 
 ## 11) 待确认决策清单
-- [ ] 灰度策略采用按流量还是按地域切分（Owner: Ema，截止 2026-03-13）。
+- [ ] 灰度策略采用按流量还是按地域切分（Owner: Mia，截止 2026-03-13）。
 - [ ] FAQ 与资源数量门槛在首发后是否继续保持（Owner: Mia，截止 2026-03-14）。
-- [ ] 回滚时是否允许仅回滚内容层而保留追踪层（Owner: Ema，截止 2026-03-14）。
+- [ ] 回滚时是否允许仅回滚内容层而保留追踪层（Owner: Mia，截止 2026-03-14）。

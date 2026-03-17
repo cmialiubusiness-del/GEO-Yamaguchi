@@ -1,0 +1,43 @@
+task_id	week	track	task_name	owner	execution_mode	required_inputs	deliverable	dod	status
+W1-01	Week1	Governance	冻结4周目标与KPI口径（中国/海外分开）	Mia	Codex+Manual	历史基线文档	《4周目标与KPI定义》	KPI字段、口径、频率全部明确	TODO
+W1-02	Week1	Audit	站点技术基线复核（/ /en /tw）	Mia	Codex	网站URL	《技术基线审计表》	robots/sitemap/canonical/hreflang/schema状态可复验	TODO
+W1-03	Week1	Audit	品牌词与服务词SERP抽样（CN/Global）	Mia	Codex+Manual	关键词清单	《SERP抽样结果》	每个关键词有Top10截图或记录	TODO
+W1-04	Week1	GEO	AI提及基线抽样（30词）	Mia	Manual	提示词清单	《AI提及基线表》	每个词有提及/未提及结论	TODO
+W1-05	Week1	Media	目标媒体池调研与打分	Mia	Codex	媒体候选名单	《媒体评分矩阵》	A/B/C层与入选理由齐全	TODO
+W1-06	Week1	Media	首批分发位决策（中国轨/海外轨）	Mia	Codex+Manual	媒体评分矩阵	《首批分发计划》	每个平台有发布人/频次/回链位	TODO
+W1-07	Week1	KB	品牌事实表建立（内部中文）	Mia	Codex	官网/对外资料	KB-01 品牌事实表	实体名、服务范围、联系方式一致	TODO
+W1-08	Week1	KB	服务事实表建立（内部中文）	Mia	Codex	产品服务资料	KB-02 服务事实表	每项服务有定义、流程、适用场景	TODO
+W1-09	Week1	KB	FAQ事实表建立（内部中文）	Mia	Codex	客服常见问题	KB-03 FAQ事实表	至少30问，含标准短答和长答	TODO
+W1-10	Week1	KB	案例事实表建立（内部中文）	Mia	Codex	可公开案例素材	KB-04 案例事实表	每案例含挑战-动作-结果-指标	TODO
+W1-11	Week1	KB	术语库建立（内部中文）	Mia	Codex	行业术语	KB-05 术语与禁用词表	术语中英映射、禁用表达明确	TODO
+W1-12	Week1	Tech SEO	三语metadata映射表初版	Mia	Codex	关键词清单	三语metadata映射TSV	/ /en /tw标题描述无重复	TODO
+W1-13	Week1	Tech SEO	robots.txt修复与提交	Mia	Codex	域名规则	robots.txt上线	返回200且含Sitemap	TODO
+W1-14	Week1	Tech SEO	sitemap.xml与子图修复	Mia	Codex	URL清单	sitemap index+子图	XML合法且URL可访问	TODO
+W1-15	Week1	Tech SEO	canonical+hflang规则注入	Mia	Codex	三语路由映射	模板代码PR	三语互链闭环抽检通过	TODO
+W1-16	Week1	Tracking	GA4基础事件字典冻结	Mia	Codex	转化定义	《GA4事件字典》	事件名、参数、触发点齐全	TODO
+W1-17	Week1	Tracking	CTA/表单/语言切换埋点接入	Mia	Codex	GA4事件字典	埋点代码PR	DebugView可看到核心事件	TODO
+W1-18	Week1	Release	发布检查清单与回滚清单更新	Mia	Codex	现有W1-06文档	《预发检查+回滚清单》	可直接执行且有通过标准	TODO
+W2-01	Week2	Page	GEO服务页信息架构与文案（zh-CN）	Mia	Codex	服务事实表	服务页zh-CN稿	结构完整：定义/流程/案例/CTA	TODO
+W2-02	Week2	Page	GEO服务页英文版（en）	Mia	Codex	zh-CN服务稿	服务页en稿	en版语义自然且与中文一致	TODO
+W2-03	Week2	Page	FAQ页结构与文案（zh-CN）	Mia	Codex	FAQ事实表	FAQ页zh-CN稿	至少20问可直接发布	TODO
+W2-04	Week2	Page	FAQ页英文版（en）	Mia	Codex	zh-CN FAQ稿	FAQ页en稿	至少20问可直接发布	TODO
+W2-05	Week2	Page	案例模板结构与首批案例（zh-CN+en）	Mia	Codex	案例事实表	案例模板与2个案例	每案例>=3个量化结果字段	TODO
+W2-06	Week2	Tech SEO	Schema注入（Organization/Service/FAQ/Breadcrumb）	Mia	Codex	事实表字段	JSON-LD代码PR	抽检页面可命中4类Schema	TODO
+W2-07	Week2	Internal Link	首页/页脚/正文内链增强	Mia	Codex	页面清单	内链策略PR	新页均有2-3条以上内链	TODO
+W2-08	Week2	QA	三语页面技术验收（预发）	Mia	Codex+Manual	预发URL	《W2验收记录》	关键检查项通过率>=95%	TODO
+W3-01	Week3	Content	第1批内容发布（8 URL, zh-CN+en）	Mia	Codex+Manual	内容brief	8篇上线页	全部可抓取并入sitemap	TODO
+W3-02	Week3	CN Distribution	知乎分发（2篇）	Mia	Manual	已上线URL	知乎发布链接	每篇含原文回链+CTA	TODO
+W3-03	Week3	CN Distribution	公众号分发（1篇）	Mia	Manual	已上线URL	公众号文章链接	含原文回链+CTA	TODO
+W3-04	Week3	CN Distribution	小红书分发（1篇）	Mia	Manual	已上线URL	小红书笔记链接	含原文回链+CTA	TODO
+W3-05	Week3	CN Indexing	百度站长提交收录	Mia	Manual	URL清单	提交截图+记录	普通收录和快速抓取都提交	TODO
+W3-06	Week3	Global Distribution	LinkedIn分发（2篇）	Mia	Manual	en URL清单	LinkedIn发布链接	每篇含原文回链+CTA	TODO
+W3-07	Week3	Global Distribution	Medium分发（1篇）	Mia	Manual	en URL清单	Medium发布链接	文末保留canonical/原文链接	TODO
+W3-08	Week3	Global Distribution	Quora问答分发（1-2问）	Mia	Manual	问题词清单	Quora回答链接	答案结构完整并带回链	TODO
+W3-09	Week3	Global Indexing	GSC/Bing/IndexNow提交	Mia	Manual	URL清单	提交日志	提交记录可追踪可复核	TODO
+W3-10	Week3	Optimization	内链与锚文本第1轮修正	Mia	Codex	抓取数据/页面清单	锚文本优化PR	核心页锚文本与意图一致	TODO
+W4-01	Week4	Content	第2批内容发布（4 URL, zh-CN+en）	Mia	Codex+Manual	内容brief	4篇上线页	全部可抓取并入sitemap	TODO
+W4-02	Week4	SEO	低CTR页面标题与描述改写	Mia	Codex	GSC数据	metadata优化PR	低CTR页均完成动作并记录前后值	TODO
+W4-03	Week4	GEO	AI提及监测（30关键词）	Mia	Manual	测试词表	《AI提及周报》	有提及率与引用URL记录	TODO
+W4-04	Week4	PR	低成本外链与品牌提及	Mia	Manual	目标站点清单	外链/提及记录	完成首批目录/合作提及	TODO
+W4-05	Week4	Review	4周复盘与下8周路线图	Mia	Codex	各周周报	《4周复盘+8周路线图》	含数据、问题、优先级、资源计划	TODO
+W4-06	Week4	Ops	文档归档与版本冻结	Mia	Codex	全部产物	归档目录与索引	所有交付可在仓库中定位	TODO

@@ -1,9 +1,11 @@
 Audience: Internal
 Language: zh-CN
 Last Updated: 2026-03-16
-Owner: Shared
+Owner: Mia
 
 # W1-03 差距地图与 4 周攻坚计划（审阅友好版）
+
+> 证据链接索引请查看：`week1/W1-03_evidence_reference.tsv`
 
 ## 一、目标
 - 目标A：4周内上线可承接 GEO/AEO/AI 搜索优化需求的服务体系页面。
@@ -56,7 +58,7 @@ Owner: Shared
 ## 三、4 周快补任务（Jira 直转）
 
 ### GEO-W1-101
-- Owner：Ema
+- Owner：Mia
 - 周期：Week 1
 - 任务：上线 `/geo/` 与引擎子页（chatgpt/perplexity/gemini）。
 - DoD：4个页面可索引、可内链、可转化。
@@ -65,7 +67,7 @@ Owner: Shared
   - https://www.webfx.com/seo/services/ai-search-optimization/
 
 ### GEO-W1-102
-- Owner：Ema
+- Owner：Mia
 - 周期：Week 1
 - 任务：修复 `robots.txt`、`sitemap.xml`、canonical。
 - DoD：robots/sitemap 返回 200，站长平台可提交。
@@ -83,7 +85,7 @@ Owner: Shared
   - https://www.firstpage.hk/seo-for-ai/
 
 ### GEO-W1-104
-- Owner：Ema
+- Owner：Mia
 - 周期：Week 2
 - 任务：20条 FAQ（中英）+ FAQPage JSON-LD。
 - DoD：抽检10条可直接回答，结构化校验通过。
@@ -108,7 +110,7 @@ Owner: Shared
   - https://www.omnius.so/geo-agency
 
 ### GEO-W1-107
-- Owner：Ema
+- Owner：Mia
 - 周期：Week 3
 - 任务：上线品牌防混淆页（About YamaguchiTech GEO）。
 - DoD：品牌词可召回官方说明页（待确认）。
@@ -124,7 +126,7 @@ Owner: Shared
   - https://clutch.co/seo-firms/generative-engine-optimization
 
 ### GEO-W1-109
-- Owner：Ema
+- Owner：Mia
 - 周期：Week 1-4
 - 任务：建立 CN+Global SERP 监控周报。
 - DoD：每周输出域名份额变化与风险预警。
@@ -143,7 +145,7 @@ Owner: Shared
 ## 四、8-12 周中期项
 
 ### GEO-M1-201
-- Owner：Ema
+- Owner：Mia
 - 任务：行业场景页矩阵（行业×引擎×渠道）。
 - KPI：新增 30+ 可索引场景页。
 - 证据：https://www.webfx.com/seo/services/ai-search-optimization/
@@ -155,7 +157,7 @@ Owner: Shared
 - 证据：https://firstpagesage.com/generative-engine-optimization/
 
 ### GEO-M1-203
-- Owner：Ema
+- Owner：Mia
 - 任务：Service/FAQ/Article 结构化体系升级。
 - KPI：核心模板页 schema 校验通过率 > 90%。
 - 证据：https://victorious.com/services/answer-engine-optimization/
@@ -167,7 +169,7 @@ Owner: Shared
 - 证据：https://nogood.io/answer-engine-optimization-service/
 
 ### GEO-M1-205
-- Owner：Ema
+- Owner：Mia
 - 任务：GEO 转化链 AB 测试。
 - KPI：GEO 线索转化率目标 +20%。
 - 证据：https://www.aipogeo.com/en/

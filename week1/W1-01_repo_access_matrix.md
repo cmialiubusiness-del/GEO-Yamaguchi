@@ -1,65 +1,37 @@
 Audience: Internal
 Language: zh-CN
-Last Updated: 2026-03-11
-Owner: Shared
+Last Updated: 2026-03-17
+Owner: Mia
 
-# W1-01 仓库权限矩阵（最小权限原则）
+# W1-01 仓库权限矩阵（Mia单人执行）
 
-## 1) 当前工作区检查结果
-- 检查路径：`/Users/mia/Documents/Codex/GEO/GEO-Yamaguchi`
-- 是否为 git 仓库：否（未检测到 `.git`）
-- 分支现状：N/A
-- 提交现状：N/A
-- CI/CD 配置：未发现（无 `.github/workflows/`、`gitlab-ci.yml`、`Jenkinsfile` 等）
-- 结论：当前无法执行受控协作与发布，需先完成仓库初始化与权限治理落地。
+## 1) 当前仓库状态
+- 路径：`/Users/mia/Documents/Codex/GEO/GEO-Yamaguchi`
+- 远程：`origin=git@github.com:cmialiubusiness-del/GEO-Yamaguchi.git`
+- 分支：`main`
+- 自动推送：本地 `.githooks/post-commit`、`.githooks/post-rewrite` 已配置
 
-## 2) 权限定义
-- `read`：可查看代码、PR、流水线与发布记录。
-- `write`：可推送到非受保护分支并创建 PR。
-- `review`：可执行代码评审并提交审批结论。
-- `merge`：可将已通过检查的 PR 合并到受保护分支。
-- `release`：可触发生产发布与回滚流程。
-- `admin`：可修改仓库保护规则、成员权限、密钥与集成配置。
+## 2) 角色与权限
 
-## 3) 角色权限矩阵
-
-| 角色 | read | write | review | merge | release | admin | 约束说明 |
+| 角色 | read | write | review | merge | release | admin | 说明 |
 |---|---|---|---|---|---|---|---|
-| Mia（规划/统筹/GEO产品） | Y | Y | Y | Y(仅产品/内容类PR) | Y(业务放行) | N | 不参与仓库管理，保留业务放行权 |
-| Ema（技术负责人） | Y | Y | Y | Y | Y | Y | 唯一默认管理员；负责技术放行与回滚决策 |
-| Engineer | Y | Y | Y | N | N | N | 可提交与评审，不可直接合并受保护分支 |
-| Content Editor | Y | Y(仅内容目录) | Y(仅内容变更) | N | N | N | 仅能修改 `content/`、`docs/` 等白名单路径 |
-| Analyst | Y | Y(仅分析目录) | Y(仅数据分析变更) | N | N | N | 仅能修改 `analytics/`、`reports/` 等白名单路径 |
+| Mia | Y | Y | Y | Y | Y | Y | 主 Owner，负责策略、代码与发布 |
+| Codex（执行助手） | Y | Y | N/A | N/A | N/A | N/A | 在 Mia 授权下执行本地改动与命令 |
+| 外部协作者（可选） | Y | 受控 | 受控 | N | N | N | 仅在临时协作场景启用 |
 
-## 4) 平台权限落地建议
-- 仓库角色组：
-  - `Repo Admin`: Ema
-  - `Maintainer-Biz`: Mia
-  - `Contributors-Eng`: Engineer
-  - `Contributors-Content`: Content Editor
-  - `Contributors-Data`: Analyst
-- 分支保护目标：
-  - `main`、`release/*`、`hotfix/*` 设为受保护分支。
-  - 禁止直接 push 到受保护分支。
-  - 必须通过状态检查后才能合并。
-- 代码所有权：
-  - 使用 `CODEOWNERS` 强制目录级审批人。
-  - `content/` 与 `docs/` 需 Mia 或其指定代理审批。
-  - `infra/`、`ci/`、`deploy/` 需 Ema 审批。
+## 3) 推荐平台配置
+- GitHub 分支保护：`main`（禁止直推、要求状态检查）。
+- 必须检查：`lint`、`unit-test`、`build`、`secret-scan`、`dependency-scan`。
+- CODEOWNERS：关键目录默认由 `@Mia` 审核。
+- Secrets：仅保留上线必需的最小集合。
 
-## 5) 当前缺失治理项
-- 缺失远程仓库与组织权限模型。
-- 缺失分支保护、CODEOWNERS、PR 模板与提交规范。
-- 缺失 CI/CD 流水线、密钥管理与发布审计链路。
+## 4) 当前缺口
+- 尚未确认 `.github/workflows/` 最小 CI。
+- 尚未确认 CODEOWNERS 与 PR 模板是否已上线。
+- 尚未形成“平台权限截图 + 配置导出”归档。
 
-## 6) 待补充信息
-- TODO_REQUIRED_FROM_MIA：确认代码托管平台（GitHub/GitLab）与组织命名规则。
-- TODO_REQUIRED_FROM_MIA：确认 `Content Editor`、`Analyst` 的人员名单与替补。
-- TODO_REQUIRED_FROM_EMA：确定仓库管理员备份人（避免单点）。
-- TODO_REQUIRED_FROM_EMA：确认目录白名单（`content/`、`analytics/`、`infra/` 的实际路径）。
-
-## 本周决策清单（Mia/Ema）
-- [ ] 决定代码托管平台与组织（Mia，截止 2026-03-12）。
-- [ ] 决定管理员与备份管理员（Ema，截止 2026-03-12）。
-- [ ] 决定角色到成员映射表（Mia/Ema，截止 2026-03-13）。
-- [ ] 批准并执行权限矩阵落地（Mia/Ema，截止 2026-03-14）。
+## 5) 本周待办
+- TODO_REQUIRED_FROM_MIA：补齐 CI Workflow 与 Required Checks。
+- TODO_REQUIRED_FROM_MIA：补齐 CODEOWNERS 与 PR 模板。
+- TODO_REQUIRED_FROM_MIA：完成权限与分支保护截图归档。
+- 可选外部输入：见 `week1/EMA_OPTIONAL_INPUTS_CHECKLIST.md`。

@@ -5,6 +5,8 @@ Owner: Shared
 
 # W1-03 直接竞品短名单（审阅友好版）
 
+> 证据链接索引请查看：`week1/W1-03_evidence_reference.tsv`
+
 ## 筛选标准（统一口径）
 1. 有可访问的 GEO/AEO/AI 搜索优化服务页。
 2. 在品牌词或服务词 SERP 中可召回官方域名。

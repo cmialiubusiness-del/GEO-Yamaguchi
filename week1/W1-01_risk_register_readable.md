@@ -1,6 +1,6 @@
 Audience: Internal
 Language: zh-CN
-Last Updated: 2026-03-11
+Last Updated: 2026-03-16
 Owner: Shared
 Source Data File: W1-01_risk_register.csv
 Record Count: 10
@@ -29,7 +29,7 @@ Record Count: 10
 - trigger_condition:
   多人开始协作但仍用本地文件传递
 - mitigation:
-  在2026-03-13前创建远程仓库并开启受保护分支
+  远程仓库已建立并绑定origin
 - owner:
   Shared
 - severity:
@@ -37,9 +37,9 @@ Record Count: 10
 - probability:
   高
 - status:
-  Open
+  Closed
 - todo_flag:
-  TODO_REQUIRED_FROM_MIA
+  -
 
 ## 记录 002
 - risk_id:
@@ -53,7 +53,7 @@ Record Count: 10
 - mitigation:
   设置备份管理员并完成最小化授权
 - owner:
-  Ema
+  Mia
 - severity:
   高
 - probability:
@@ -61,7 +61,7 @@ Record Count: 10
 - status:
   Open
 - todo_flag:
-  TODO_REQUIRED_FROM_EMA
+  OPTIONAL_INFO_FROM_EMA
 
 ## 记录 003
 - risk_id:
@@ -75,15 +75,15 @@ Record Count: 10
 - mitigation:
   启用main保护并禁止直接push
 - owner:
-  Ema
+  Mia
 - severity:
   高
 - probability:
   高
 - status:
-  Open
+  In Progress
 - todo_flag:
-  TODO_REQUIRED_FROM_EMA
+  OPTIONAL_INFO_FROM_EMA
 
 ## 记录 004
 - risk_id:
@@ -97,7 +97,7 @@ Record Count: 10
 - mitigation:
   落地lint test build secret-scan dependency-scan
 - owner:
-  Ema
+  Mia
 - severity:
   高
 - probability:
@@ -105,7 +105,7 @@ Record Count: 10
 - status:
   Open
 - todo_flag:
-  TODO_REQUIRED_FROM_EMA
+  OPTIONAL_INFO_FROM_EMA
 
 ## 记录 005
 - risk_id:
@@ -125,7 +125,7 @@ Record Count: 10
 - probability:
   高
 - status:
-  Open
+  In Progress
 - todo_flag:
   TODO_REQUIRED_FROM_MIA
 
@@ -147,7 +147,7 @@ Record Count: 10
 - probability:
   中
 - status:
-  Open
+  In Progress
 - todo_flag:
   TODO_REQUIRED_FROM_MIA
 
@@ -161,17 +161,17 @@ Record Count: 10
 - trigger_condition:
   发布后出现P1问题且无可用回滚基线
 - mitigation:
-  每次发布前确认稳定Tag并演练回滚
+  已具备Runbook但需完成实战演练
 - owner:
-  Ema
+  Mia
 - severity:
   高
 - probability:
   中
 - status:
-  Open
+  In Progress
 - todo_flag:
-  TODO_REQUIRED_FROM_EMA
+  OPTIONAL_INFO_FROM_EMA
 
 ## 记录 008
 - risk_id:
@@ -185,7 +185,7 @@ Record Count: 10
 - mitigation:
   启用密钥托管与secret-scan并最小化访问权限
 - owner:
-  Ema
+  Mia
 - severity:
   高
 - probability:
@@ -193,7 +193,7 @@ Record Count: 10
 - status:
   Open
 - todo_flag:
-  TODO_REQUIRED_FROM_EMA
+  OPTIONAL_INFO_FROM_EMA
 
 ## 记录 009
 - risk_id:
@@ -227,7 +227,7 @@ Record Count: 10
 - trigger_condition:
   发布后2小时内未完成监控和业务验收
 - mitigation:
-  执行发布后双阶段验证并在发布单签收
+  QA与Runbook已就绪但需上线演练闭环
 - owner:
   Shared
 - severity:
@@ -235,6 +235,6 @@ Record Count: 10
 - probability:
   中
 - status:
-  Open
+  In Progress
 - todo_flag:
   TODO_REQUIRED_FROM_MIA

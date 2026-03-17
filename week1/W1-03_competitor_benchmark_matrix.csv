@@ -1,17 +1,18 @@
 Audience: Internal
 Language: zh-CN
 Last Updated: 2026-03-16
-Owner: Ema
+Owner: Mia
+Evidence Reference: week1/W1-03_evidence_reference.tsv
 
-市场,公司,业务定位,业务模式,页面结构评分(1-5),技术可引用评分(1-5),分发评分(1-5),公司透明度(1-5),更新活跃度(1-5),威胁评分(0-100),关键压制点,证据1,证据2,证据3
-GLOBAL,YamaguchiTech,无独立GEO/AEO服务页,通用营销叙事,1,1,1,2,1,35,品牌词歧义且服务词承接弱,https://yamaguchitech.cn/en,https://yamaguchitech.cn/sitemap.xml,https://search.brave.com/search?q=YamaguchiTech%20GEO&source=web
-CN,YouFind AIPOGEO,GEO+AI SEO专项,评估报告+执行方案+案例,4,2,3,3,4,84,GEO产品化强且可直接承接服务词,https://www.aipogeo.com/en/,https://www.youfind.hk/about,https://www.aipogeo.com/sitemap.xml
-CN,First Page HK,SEO for AI专项,咨询+持续优化,5,4,4,3,3,82,SEO for AI词面强且转化结构完整,https://www.firstpage.hk/seo-for-ai/,https://www.firstpage.hk/sitemap.xml,https://search.brave.com/search?q=First%20Page%20SEO%20for%20AI%20Hong%20Kong&source=web
-CN,AI SEO+ HK,AI SEO增长服务,项目制+持续优化,4,4,4,4,4,80,服务词覆盖广且CTA密集,https://aimarketing.com.hk/en/seo-service/,https://aimarketing.com.hk/en/about-us/,https://aimarketing.com.hk/sitemap.xml
-CN,Charlesworth,AEO/GEO+中国渠道联动,审计+渠道打包+持续服务,4,4,4,5,3,83,GEO与Baidu/Wechat/XHS联动模型成熟,https://www.charlesworth-group.com/aeo-geo-optimisation-services,https://www.charlesworth-group.com/about-us,https://www.charlesworth-group.com/sitemap.xml
-CN,Marketing to China (GMA),中国渠道增长协同型,咨询项目制+代运营,3,3,4,5,3,76,若不做GEO+渠道联动将被替代,https://marketingtochina.com/xiaohongshu-agency-china/,https://marketingtochina.com/about-us/,https://marketingtochina.com/sitemap_index.xml
-GLOBAL,NoGood,AEO专项服务,AEO服务+内容飞轮,5,5,4,5,4,90,AEO商业词与内容权重双重压制,https://nogood.io/answer-engine-optimization-service/,https://nogood.io/,https://nogood.io/sitemap.xml
-GLOBAL,Omnius,GEO/AI Search专项,引擎拆分服务包+审计,5,4,4,3,4,87,GEO定位清晰且引擎覆盖完整,https://www.omnius.so/geo-agency,https://www.omnius.so/about,https://www.omnius.so/sitemap.xml
-GLOBAL,First Page Sage,GEO咨询服务,GEO咨询交付,3,3,3,2,3,72,GEO关键词相关性强且品牌权威高,https://firstpagesage.com/generative-engine-optimization/,https://firstpagesage.com/about/,https://firstpagesage.com/sitemap.xml
-GLOBAL,Victorious,AEO服务线扩展,企业SEO体系+AEO专项,4,4,4,4,4,86,AEO词竞争强且企业客户信任高,https://victorious.com/services/answer-engine-optimization/,https://victorious.com/company/,https://victorious.com/sitemap.xml
-GLOBAL,WebFX,AI Search Optimization,规模化服务+内容平台,5,4,5,3,4,88,内容资产规模会压制新进入者,https://www.webfx.com/seo/services/ai-search-optimization/,https://www.webfx.com/about/,https://www.webfx.com/sitemap_index.xml
+市场,公司,业务定位,业务模式,页面结构评分(1-5),技术可引用评分(1-5),分发评分(1-5),公司透明度(1-5),更新活跃度(1-5),威胁评分(0-100),关键压制点,证据ID1,证据ID2,证据ID3
+GLOBAL,YamaguchiTech,无独立GEO/AEO服务页,通用营销叙事,1,1,1,2,1,35,品牌词歧义且服务词承接弱,SRC-055,SRC-056,SRC-028
+CN,YouFind AIPOGEO,GEO+AI SEO专项,评估报告+执行方案+案例,4,2,3,3,4,84,GEO产品化强且可直接承接服务词,SRC-041,SRC-054,SRC-042
+CN,First Page HK,SEO for AI专项,咨询+持续优化,5,4,4,3,3,82,SEO for AI词面强且转化结构完整,SRC-046,SRC-047,SRC-018
+CN,AI SEO+ HK,AI SEO增长服务,项目制+持续优化,4,4,4,4,4,80,服务词覆盖广且CTA密集,SRC-002,SRC-001,SRC-003
+CN,Charlesworth,AEO/GEO+中国渠道联动,审计+渠道打包+持续服务,4,4,4,5,3,83,GEO与Baidu/Wechat/XHS联动模型成熟,SRC-044,SRC-043,SRC-045
+CN,Marketing to China (GMA),中国渠道增长协同型,咨询项目制+代运营,3,3,4,5,3,76,若不做GEO+渠道联动将被替代,SRC-012,SRC-010,SRC-011
+GLOBAL,NoGood,AEO专项服务,AEO服务+内容飞轮,5,5,4,5,4,90,AEO商业词与内容权重双重压制,SRC-014,SRC-013,SRC-015
+GLOBAL,Omnius,GEO/AI Search专项,引擎拆分服务包+审计,5,4,4,3,4,87,GEO定位清晰且引擎覆盖完整,SRC-049,SRC-048,SRC-050
+GLOBAL,First Page Sage,GEO咨询服务,GEO咨询交付,3,3,3,2,3,72,GEO关键词相关性强且品牌权威高,SRC-006,SRC-005,SRC-007
+GLOBAL,Victorious,AEO服务线扩展,企业SEO体系+AEO专项,4,4,4,4,4,86,AEO词竞争强且企业客户信任高,SRC-039,SRC-038,SRC-040
+GLOBAL,WebFX,AI Search Optimization,规模化服务+内容平台,5,4,5,3,4,88,内容资产规模会压制新进入者,SRC-052,SRC-051,SRC-053

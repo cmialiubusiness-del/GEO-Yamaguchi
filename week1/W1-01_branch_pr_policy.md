@@ -1,95 +1,58 @@
 Audience: Internal
 Language: zh-CN
-Last Updated: 2026-03-11
-Owner: Shared
+Last Updated: 2026-03-17
+Owner: Mia
 
-# W1-01 分支与 PR 治理规范
+# W1-01 分支与 PR 治理规范（Mia单人执行）
 
 ## 1) 适用范围
-- 适用于 `GEO-Yamaguchi` 仓库所有代码、配置、内容与数据分析变更。
-- 生效前提：先完成仓库初始化与受保护分支配置。
+- 适用于 `GEO-Yamaguchi` 仓库的代码、配置、内容、数据文档变更。
+- 目标：在单人执行条件下保持可追溯、可回滚、可审计。
 
 ## 2) 分支策略
-- 主干模式：`main` 为唯一长期分支，功能分支短生命周期。
-- 受保护分支：`main`、`release/*`、`hotfix/*`。
-- 分支命名规范：
+- 主干分支：`main`。
+- 工作分支：
   - `feat/<ticket>-<short-desc>`
   - `fix/<ticket>-<short-desc>`
   - `docs/<ticket>-<short-desc>`
   - `chore/<ticket>-<short-desc>`
-  - `release/<YYYYMMDD>-<version>`
-  - `hotfix/<incident>-<short-desc>`
-- 命名示例：
-  - `feat/W1-12-repo-audit-log`
-  - `hotfix/INC-20260311-login-timeout`
+- 发布分支：`release/<YYYYMMDD>-<version>`。
+- 热修复分支：`hotfix/<incident>-<short-desc>`。
 
 ## 3) 提交规范
-- 强制使用 Conventional Commits：
-  - `feat(scope): 描述`
-  - `fix(scope): 描述`
-  - `docs(scope): 描述`
-  - `chore(scope): 描述`
-  - `refactor(scope): 描述`
-  - `test(scope): 描述`
-- 单次提交必须可回滚，禁止将无关改动混入同一提交。
-- 提交信息尾部附任务号：`Refs: W1-xx` 或事件号：`Inc: INC-xxxx`。
+- 使用 Conventional Commits：`feat|fix|docs|chore|refactor|test(scope): 描述`。
+- 每次提交只做一类改动，保证可回滚。
+- Commit message 尾部附任务号：`Refs: Wx-xx`。
 
-## 4) PR 创建与检查要求
-- PR 标题：`[类型] 简述 (ticket)`，示例：`[feat] 增加发布前校验脚本 (W1-21)`。
-- PR 描述必须包含：
-  - 变更背景
-  - 影响范围
-  - 验证步骤
-  - 回滚方式
-- 必须通过的检查项（全部绿色才可合并）：
+## 4) PR 最低要求
+- PR 标题：`[类型] 简述 (ticket)`。
+- PR 描述必须包含：变更背景、影响范围、验证步骤、回滚方式。
+- 必须通过检查项：
   - `lint`
   - `unit-test`
   - `build`
   - `dependency-scan`
   - `secret-scan`
-  - `policy-check`（分支命名、提交规范、PR 模板完整性）
+  - `policy-check`
 
-## 5) 审核人规则
-- 基线规则：
-  - 至少 1 名非作者审核通过。
-  - 作者不可自审自合并。
-- 强制审批人规则：
-  - 涉及 `infra/`、`ci/`、`deploy/`、权限配置：必须 Ema 审核通过。
-  - 涉及 `content/`、`docs/`、产品策略文档：必须 Mia 审核通过。
-  - 同时涉及技术与业务目录：Mia 与 Ema 均需通过。
-- 评审 SLA：
-  - 常规 PR：24 小时内首次反馈。
-  - 紧急 PR：2 小时内首次反馈。
-
-## 6) 合并规则
-- 仅允许 `Squash and Merge`。
+## 5) 审核与合并规则（单人模式）
+- 技术与业务目录由 Mia 统一评审。
 - 合并前必须满足：
-  - 全部状态检查通过。
-  - 全部强制审批人通过。
-  - 所有对话已解决。
-  - 分支与 `main` 已同步到最新。
-- 禁止：
-  - 直接 push 到受保护分支。
-  - `force push` 到受保护分支。
+  - 检查项全绿。
+  - 关键变更已做本地或预发验证。
+  - 回滚步骤已写入 PR 描述。
+- 合并方式：仅 `Squash and Merge`。
+- 禁止直接 push 到受保护分支（如平台策略允许请务必开启保护）。
 
-## 7) 热修复规则
-- 触发条件：生产故障、严重安全事件、核心业务阻断。
+## 6) 热修复规则
+- 触发条件：生产故障、核心链路中断、安全紧急问题。
 - 执行流程：
-  - 从 `main` 创建 `hotfix/*` 分支。
-  - 提交最小变更，仅修复故障本体。
-  - 必须通过 `build`、`unit-test`、`secret-scan` 三项最低检查。
-  - 审批要求：Ema 必审；若影响用户可见行为，Mia 必须业务确认。
-  - 合并后立即打 Tag 并发布。
-  - 24 小时内补充复盘与测试，确保变更回灌主线流程。
+  - 从 `main` 切 `hotfix/*`。
+  - 仅提交最小修复。
+  - 至少通过 `build + unit-test + secret-scan`。
+  - 合并后立刻打 Tag，24小时内补复盘。
 
-## 8) 落地任务
-- TODO_REQUIRED_FROM_MIA：确认 PR 模板字段中的业务验收项。
-- TODO_REQUIRED_FROM_MIA：确认紧急发布对外沟通是否需要额外签核节点。
-- TODO_REQUIRED_FROM_EMA：提供 CI 检查任务真实名称并配置为 Required Checks。
-- TODO_REQUIRED_FROM_EMA：提交 `CODEOWNERS` 与分支保护策略配置。
-
-## 本周决策清单（Mia/Ema）
-- [ ] 确认分支模型采用主干模式（Mia/Ema）。
-- [ ] 确认受保护分支列表与检查项（Ema）。
-- [ ] 确认强制审批目录与审批人映射（Mia/Ema）。
-- [ ] 确认热修复最低检查项与应急 SLA（Mia/Ema）。
+## 7) 待办
+- TODO_REQUIRED_FROM_MIA：在 GitHub 启用 `main` 分支保护与 Required Checks。
+- TODO_REQUIRED_FROM_MIA：新增 PR 模板与 `CODEOWNERS`。
+- 可选外部输入：见 `week1/EMA_OPTIONAL_INPUTS_CHECKLIST.md`。

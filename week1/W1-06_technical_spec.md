@@ -1,7 +1,7 @@
 Audience: Internal
 Language: zh-CN
 Last Updated: 2026-03-12
-Owner: Shared
+Owner: Mia
 
 # W1-06 技术实施规格（SEO + 追踪 + 可回滚）
 
@@ -153,16 +153,16 @@ Owner: Shared
 
 | 事件名 | 触发时机 | 关键参数 | 是否转化 | Owner |
 |---|---|---|---|---|
-| `cta_click` | 点击模块 CTA | `cta_id`,`cta_text`,`position`,`target_url` | 否 | Ema |
-| `lang_switch` | 语言切换 | `from_lang`,`to_lang`,`from_path`,`to_path` | 否 | Ema |
-| `form_start` | 表单首次聚焦 | `form_id`,`entry_section` | 否 | Ema |
-| `form_submit` | 表单提交发起 | `form_id`,`field_count` | 否 | Ema |
-| `form_submit_success` | 表单提交成功 | `form_id`,`lead_type`,`response_ms` | 是 | Ema |
-| `form_submit_error` | 表单提交失败 | `form_id`,`error_code`,`error_stage` | 否 | Ema |
-| `faq_expand` | FAQ 折叠项展开 | `faq_id`,`faq_topic`,`page_lang` | 否 | Ema |
-| `resource_card_click` | 点击资源卡片 | `resource_id`,`position`,`page_lang` | 否 | Ema |
-| `case_card_click` | 点击案例卡片 | `case_id`,`position`,`page_lang` | 否 | Ema |
-| `nav_hub_click` | 点击导航Hub入口 | `hub_type`,`from_section`,`page_lang` | 否 | Ema |
+| `cta_click` | 点击模块 CTA | `cta_id`,`cta_text`,`position`,`target_url` | 否 | Mia |
+| `lang_switch` | 语言切换 | `from_lang`,`to_lang`,`from_path`,`to_path` | 否 | Mia |
+| `form_start` | 表单首次聚焦 | `form_id`,`entry_section` | 否 | Mia |
+| `form_submit` | 表单提交发起 | `form_id`,`field_count` | 否 | Mia |
+| `form_submit_success` | 表单提交成功 | `form_id`,`lead_type`,`response_ms` | 是 | Mia |
+| `form_submit_error` | 表单提交失败 | `form_id`,`error_code`,`error_stage` | 否 | Mia |
+| `faq_expand` | FAQ 折叠项展开 | `faq_id`,`faq_topic`,`page_lang` | 否 | Mia |
+| `resource_card_click` | 点击资源卡片 | `resource_id`,`position`,`page_lang` | 否 | Mia |
+| `case_card_click` | 点击案例卡片 | `case_id`,`position`,`page_lang` | 否 | Mia |
+| `nav_hub_click` | 点击导航Hub入口 | `hub_type`,`from_section`,`page_lang` | 否 | Mia |
 
 ## 10) QA 验收门槛
 - canonical：抽检页面 100% 单值正确。
@@ -176,9 +176,9 @@ Owner: Shared
   - 资源中心达到计划数量并被 sitemap 收录。
   - 首页到服务/案例/资源/FAQ 的显式入口完整。
 
-## 11) 责任边界（Mia / Ema）
+## 11) 责任边界（Mia）
 
-| 模块 | Mia 职责 | Ema 职责 |
+| 模块 | Mia 职责 | Mia 职责 |
 |---|---|---|
 | 信息架构与栏目策略 | 确认 FAQ/资源/服务/案例栏目结构与优先级 | 落地路由、重定向、canonical/hreflang |
 | robots 与 sitemap | 确认索引白名单/黑名单 | 实现 robots/sitemap 与自动更新 |
@@ -205,7 +205,7 @@ Owner: Shared
 - [ ] 主域名固定 `www` 还是裸域（Owner: Mia，截止 2026-03-13）。
 - [ ] `/tw` 是否长期保留，不改为 `/zh-tw`（Owner: Mia，截止 2026-03-13）。
 - [ ] FAQ 与资源页 slug 命名规范（按主题还是按问题句）（Owner: Mia，截止 2026-03-13）。
-- [ ] 历史路径迁移保留时长（90 天或 180 天）（Owner: Ema，截止 2026-03-13）。
-- [ ] GA4 接入方式（GTM 还是原生 gtag）与 Measurement ID（Owner: Ema，截止 2026-03-13）。
+- [ ] 历史路径迁移保留时长（90 天或 180 天）（Owner: Mia，截止 2026-03-13）。
+- [ ] GA4 接入方式（GTM 还是原生 gtag）与 Measurement ID（Owner: Mia，截止 2026-03-13）。
 - [ ] `form_submit_success` 之外是否追加 `resource_card_click` 为辅助转化（Owner: Mia，截止 2026-03-14）。
-- [ ] SERP 周报产物归档路径与查看权限（Owner: Mia / Ema，截止 2026-03-14）。
+- [ ] SERP 周报产物归档路径与查看权限（Owner: Mia，截止 2026-03-14）。
